@@ -189,4 +189,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Cyberpunk 2077 · Updated 2026-12-13 · Shared under the MIT License*
+*Cyberpunk 2077 · Updated 2026-12-14 · Shared under the MIT License*
